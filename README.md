@@ -1,5 +1,16 @@
 # BAGO Music SaaS
 
+## Estado de la demostración pública
+
+La demostración de GitHub Pages está temporalmente retirada para revisar su interfaz. La página pública informa de este estado; las interfaces de `static/` se excluyen de la publicación de Pages. El código de la aplicación, la CLI, los recursos y su historial se conservan sin cambios.
+
+La PWA y el contenedor Android que abren esa misma URL muestran también el estado de pausa; no se presenta la URL como una aplicación operativa durante la revisión. Las copias ya almacenadas en caché pueden requerir una recarga.
+
+Este experimento musical es independiente de ALIFE Memories y BAGO5. La presentación del proyecto actual está en https://alifememories.com/.
+
+Las instrucciones siguientes se conservan como referencia de desarrollo. Esta actualización documental no acredita pruebas nuevas del backend, Telegram, Android ni de la aplicación local.
+
+
 ## Deploy en 2 minutos
 
 ### Opcion 1: Render.com (Gratis, recomendado)
