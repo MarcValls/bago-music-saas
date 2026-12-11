@@ -1,0 +1,21 @@
+# Keep source code in Git while publishing only the temporary status page.
+# GitHub Pages builds master with Jekyll; restore exclusions only after demo review.
+exclude:
+  - ".env.example"
+  - ".github"
+  - ".gitignore"
+  - "Dockerfile"
+  - "README.md"
+  - "app"
+  - "cli.py"
+  - "diagnose.py"
+  - "docker-compose.yml"
+  - "manifest.json"
+  - "render.yaml"
+  - "requirements.txt"
+  - "send_telegram.py"
+  - "setup_webhook.py"
+  - "static"
+  - "telegram_polling.py"
+  - "twa-manifest.json"
+  - "twa"
